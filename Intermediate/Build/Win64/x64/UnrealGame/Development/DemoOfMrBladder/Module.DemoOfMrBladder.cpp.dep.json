@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "q:\\epic games\\perforce\\mrbladderdemopj\\intermediate\\build\\win64\\x64\\unrealgame\\development\\demoofmrbladder\\module.demoofmrbladder.cpp",
+        "ProvidedModule": "",
+        "PCH": "q:\\epic games\\perforce\\mrbladderdemopj\\intermediate\\build\\win64\\x64\\demoofmrbladder\\development\\core\\sharedpch.core.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "q:\\epic games\\perforce\\mrbladderdemopj\\intermediate\\build\\win64\\x64\\unrealgame\\development\\demoofmrbladder\\definitions.demoofmrbladder.h",
+            "q:\\epic games\\perforce\\mrbladderdemopj\\intermediate\\source\\demoofmrbladder.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

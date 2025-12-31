@@ -1,0 +1,8 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.DemoOfMrBladder.cpp.obj": [
+			"DemoOfMrBladder.cpp.obj"
+		]
+	}
+}
